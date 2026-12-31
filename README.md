@@ -11,6 +11,8 @@ Each kit is self-contained: it has its own workspace, lockfile, checks and versi
 import from another kit. Work inside a kit's folder; its README has the install, usage and
 publish instructions.
 
+Using MetaObjects? [Tell us what you're building](https://github.com/metaobjectsdev/ui-kits/issues/new), and star the project if it helps you.
+
 ## License
 
 [Apache-2.0](LICENSE).
